@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Loan EMI & Lead Tracker",
+    "slug": "loan-emi-lead-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.yourname.loanemileadtracker"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
